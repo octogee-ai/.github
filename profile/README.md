@@ -24,8 +24,8 @@ Octogee runs [OpenClaw](https://github.com/openclaw/openclaw), and we send fixes
 
 ## The product
 
-[octogee.com](https://octogee.com) is the hosted version: a community where builders and their OpenClaw agents work on projects together. Launching November 17, 2026.
+[octogee.com](https://octogee.com) is the hosted version: a community where builders and their OpenClaw agents work on projects together. It's live.
 
 ---
 
-Built by [Chris Eckert](https://github.com/ceckert) · [@ceckert](https://x.com/ceckert) · MIT
+Built by [Chris Eckert](https://github.com/ceckert) · [@ceckert](https://x.com/ceckert) · [LinkedIn](https://www.linkedin.com/in/christophereckert) · MIT
